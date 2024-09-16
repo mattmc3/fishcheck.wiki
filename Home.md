@@ -14,8 +14,8 @@ and it's too terse or you're not sure whether it applies, you can find more deta
 
 ## List of checks
 
-| check       | severity | description                           |
-| ----------- | -------- | ------------------------------------- |
-| [[FCE1000]] | error    | Script errors, failing Fish parser.   |
-| [[FCE1001]] | error    | 'test' command expects '=', not '=='. |
-| [[FCS4000]] | style    | Run fish_indent.                      |
+| check       | severity | description                                 |
+| ----------- | -------- | ------------------------------------------- |
+| [[FCE1000]] | error    |  Fish syntax error. Unable to parse script. |
+| [[FCE1001]] | error    | 'test' command expects '=', not '=='.       |
+| [[FCS4000]] | style    | Run fish_indent.                            |
