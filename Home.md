@@ -20,4 +20,4 @@ and it's too terse or you're not sure whether it applies, you can find more deta
 | [[FC1001]] | warning  | Run fish_indent                                                 |
 | [[FC1002]] | error    | Use '#!/usr/bin/env fish' for Fish's shebang                    |
 | [[FC1003]] | error    | test command does not support '=='                              |
-
+| [[FC1004]] | error    | Found bash-ism ';then'                                          |
