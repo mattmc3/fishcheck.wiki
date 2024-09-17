@@ -14,11 +14,10 @@ and it's too terse or you're not sure whether it applies, you can find more deta
 
 ## List of checks
 
-| check       | severity | description                                         |
-| ----------- | -------- | --------------------------------------------------- |
-| [[FCE1000]] | error    |  Fish syntax error. Unable to parse script.         |
-| [[FCE1001]] | error    | 'test' command expects '=', not '=='.               |
-| [[FCE1002]] | error    | Fish does not support double bracket test.          |
-| [[FCE1003]] | error    | Count used incorrectly in a conditional test.       |
-| [[FCW2000]] | warning  | Local variable in block shadows outer-scoped local. |
-| [[FCS4000]] | style    | Run fish_indent.                                    |
+| check      | severity | description                                                     |
+| ---------- | -------- | --------------------------------------------------------------- |
+| [[FC1000]] | error    | Fish syntax error. Unable to parse script.                      |
+| [[FC1001]] | warning  | Run fish_indent                                                 |
+| [[FC1002]] | error    | Use '#!/usr/bin/env fish' for Fish's shebang                    |
+| [[FC1003]] | error    | test command does not support '=='                              |
+
